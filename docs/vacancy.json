@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-07 15:50",
- "source_time": "2026-12-07 15:50",
+ "generated_at": "2026-12-07 16:05",
+ "source_time": "2026-12-07 16:05",
  "stores": {
   "sagamidai_tr": {
    "name": "TR相模台",
@@ -2210,45 +2210,6 @@
      "rooms": [],
      "price": 24200,
      "area": 13.57
-    }
-   ],
-   "summary": "満室御礼"
-  },
-  "simoogino_a": {
-   "name": "下荻野A",
-   "kind": "outdoor",
-   "mode": "type",
-   "page": "/atsugi/simoogino/a",
-   "list_page": "/okugai/atsugi",
-   "campaign": "６か月以上利用で初月賃料無料",
-   "show_area": true,
-   "detail_px": null,
-   "total": 4,
-   "vacant": 0,
-   "rows": [
-    {
-     "type": "3.2帖",
-     "tatami": 3.2,
-     "w": 200,
-     "d": 260,
-     "h": 200,
-     "total": 2,
-     "vacant": 0,
-     "rooms": [],
-     "price": 12100,
-     "area": 5.2
-    },
-    {
-     "type": "4.0帖",
-     "tatami": 4.0,
-     "w": 280,
-     "d": 220,
-     "h": 220,
-     "total": 2,
-     "vacant": 0,
-     "rooms": [],
-     "price": 14300,
-     "area": 6.16
     }
    ],
    "summary": "満室御礼"
