@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-10-13 20:44",
- "source_time": "2026-10-13 17:02",
+ "generated_at": "2026-12-07 15:50",
+ "source_time": "2026-12-07 15:50",
  "stores": {
   "sagamidai_tr": {
    "name": "TR相模台",
@@ -267,7 +267,7 @@
    "show_area": true,
    "detail_px": 24,
    "total": 19,
-   "vacant": 1,
+   "vacant": 0,
    "rows": [
     {
      "type": "1.5帖",
@@ -288,10 +288,8 @@
      "d": 220,
      "h": 230,
      "total": 3,
-     "vacant": 1,
-     "rooms": [
-      "nT3"
-     ],
+     "vacant": 0,
+     "rooms": [],
      "price": 14300,
      "area": 4.18
     },
@@ -332,7 +330,7 @@
      "area": 13.57
     }
    ],
-   "summary": "2.6帖 空き室有り"
+   "summary": "満室御礼"
   },
   "isobe": {
    "name": "磯部",
@@ -745,7 +743,7 @@
    "show_area": false,
    "detail_px": null,
    "total": 60,
-   "vacant": 4,
+   "vacant": 3,
    "rows": [
     {
      "type": "1.5帖",
@@ -782,10 +780,8 @@
      "d": 230,
      "h": 230,
      "total": 9,
-     "vacant": 1,
-     "rooms": [
-      "T36"
-     ],
+     "vacant": 0,
+     "rooms": [],
      "price": 11000,
      "area": 4.37
     },
@@ -838,7 +834,7 @@
      "area": 13.57
     }
    ],
-   "summary": "1.5帖・2.6帖 空き室有り"
+   "summary": "1.5帖 空き室有り"
   },
   "kamiogino": {
    "name": "上荻野",
@@ -893,6 +889,69 @@
    ],
    "summary": "6.0帖 空き室有り"
   },
+  "kamiogino_a": {
+   "name": "上荻野A",
+   "kind": "outdoor",
+   "mode": "type",
+   "page": "/atsugi/kamiogino/a",
+   "list_page": "/okugai/atsugi",
+   "campaign": "６か月以上利用で初月賃料無料",
+   "show_area": false,
+   "detail_px": null,
+   "total": 18,
+   "vacant": 0,
+   "rows": [
+    {
+     "type": "2.6帖",
+     "tatami": 2.6,
+     "w": 190,
+     "d": 220,
+     "h": 230,
+     "total": 6,
+     "vacant": 0,
+     "rooms": [],
+     "price": 12100,
+     "area": 4.2
+    },
+    {
+     "type": "3.2帖",
+     "tatami": 3.2,
+     "w": 200,
+     "d": 260,
+     "h": 200,
+     "total": 2,
+     "vacant": 0,
+     "rooms": [],
+     "price": 14850,
+     "area": 5.2
+    },
+    {
+     "type": "4.1帖",
+     "tatami": 4.1,
+     "w": 290,
+     "d": 230,
+     "h": 230,
+     "total": 4,
+     "vacant": 0,
+     "rooms": [],
+     "price": 18480,
+     "area": 6.6
+    },
+    {
+     "type": "8.0帖",
+     "tatami": 8.0,
+     "w": 230,
+     "d": 590,
+     "h": 230,
+     "total": 6,
+     "vacant": 0,
+     "rooms": [],
+     "price": 27500,
+     "area": 13.5
+    }
+   ],
+   "summary": "満室御礼"
+  },
   "kokubuminami": {
    "name": "国分南",
    "kind": "outdoor",
@@ -903,7 +962,7 @@
    "show_area": true,
    "detail_px": 20,
    "total": 6,
-   "vacant": 1,
+   "vacant": 2,
    "rows": [
     {
      "type": "2.2帖",
@@ -924,8 +983,10 @@
      "d": 260,
      "h": 200,
      "total": 3,
-     "vacant": 0,
-     "rooms": [],
+     "vacant": 1,
+     "rooms": [
+      "T3303"
+     ],
      "price": 16500,
      "area": 5.2
     },
@@ -944,7 +1005,7 @@
      "area": 13.57
     }
    ],
-   "summary": "8.4帖 空き室有り"
+   "summary": "3.2帖・8.4帖 空き室有り"
   },
   "sagamidai": {
    "name": "相模台",
@@ -956,7 +1017,7 @@
    "show_area": false,
    "detail_px": 20,
    "total": 17,
-   "vacant": 0,
+   "vacant": 1,
    "rows": [
     {
      "type": "2.2帖",
@@ -965,8 +1026,10 @@
      "d": 185,
      "h": 215,
      "total": 6,
-     "vacant": 0,
-     "rooms": [],
+     "vacant": 1,
+     "rooms": [
+      "S3103"
+     ],
      "price": 13750,
      "area": 3.52
     },
@@ -983,7 +1046,7 @@
      "area": 5.27
     }
    ],
-   "summary": "満室御礼"
+   "summary": "2.2帖 空き室有り"
   },
   "sagamidai_bike": {
    "name": "相模台",
@@ -995,7 +1058,7 @@
    "show_area": false,
    "detail_px": 20,
    "total": 2,
-   "vacant": 0,
+   "vacant": 1,
    "rows": [
     {
      "room": "BKdT1",
@@ -1007,7 +1070,7 @@
      "h": 180,
      "area": 3.48,
      "price": 15400,
-     "vacant": false
+     "vacant": true
     },
     {
      "room": "BKdT2",
@@ -1022,7 +1085,7 @@
      "vacant": false
     }
    ],
-   "summary": "満室御礼"
+   "summary": "空室有（1台）"
   },
   "nakatu_b": {
    "name": "中津B",
@@ -1067,8 +1130,10 @@
      "d": 170,
      "h": 210,
      "total": 8,
-     "vacant": 0,
-     "rooms": [],
+     "vacant": 1,
+     "rooms": [
+      "nT1614"
+     ],
      "price": 9900,
      "area": 3.57
     },
@@ -1079,10 +1144,8 @@
      "d": 260,
      "h": 200,
      "total": 4,
-     "vacant": 1,
-     "rooms": [
-      "T1635"
-     ],
+     "vacant": 0,
+     "rooms": [],
      "price": 12100,
      "area": 5.2
     },
@@ -1135,7 +1198,7 @@
      "area": 13.57
     }
    ],
-   "summary": "3.2帖 空き室有り"
+   "summary": "2.2帖 空き室有り"
   },
   "cyuourinkannisi": {
    "name": "中央林間西",
@@ -1192,8 +1255,10 @@
      "d": 260,
      "h": 200,
      "total": 8,
-     "vacant": 0,
-     "rooms": [],
+     "vacant": 1,
+     "rooms": [
+      "T24"
+     ],
      "price": 17600,
      "area": 5.2
     },
@@ -1218,10 +1283,8 @@
      "d": 470,
      "h": 210,
      "total": 7,
-     "vacant": 1,
-     "rooms": [
-      "nT54"
-     ],
+     "vacant": 0,
+     "rooms": [],
      "price": 30800,
      "area": 10.34
     },
@@ -1238,7 +1301,7 @@
      "area": 13.57
     }
    ],
-   "summary": "4.1帖・6.3帖 空き室有り"
+   "summary": "3.2帖・4.1帖 空き室有り"
   },
   "simoogino_c": {
    "name": "下荻野C",
@@ -1616,8 +1679,8 @@
      "total": 18,
      "vacant": 2,
      "rooms": [
-      "T6",
-      "T8"
+      "T8",
+      "T23"
      ],
      "price": 24200,
      "area": 13.57
@@ -1881,7 +1944,7 @@
    "show_area": false,
    "detail_px": 26,
    "total": 27,
-   "vacant": 1,
+   "vacant": 2,
    "rows": [
     {
      "type": "2.0帖",
@@ -1950,8 +2013,10 @@
      "d": 580,
      "h": 230,
      "total": 2,
-     "vacant": 0,
-     "rooms": [],
+     "vacant": 1,
+     "rooms": [
+      "sT3027"
+     ],
      "price": 27500,
      "area": 12.76
     },
@@ -2158,21 +2223,9 @@
    "campaign": "６か月以上利用で初月賃料無料",
    "show_area": true,
    "detail_px": null,
-   "total": 12,
+   "total": 4,
    "vacant": 0,
    "rows": [
-    {
-     "type": "2.6帖",
-     "tatami": 2.6,
-     "w": 190,
-     "d": 230,
-     "h": 230,
-     "total": 2,
-     "vacant": 0,
-     "rooms": [],
-     "price": 11000,
-     "area": 4.37
-    },
     {
      "type": "3.2帖",
      "tatami": 3.2,
@@ -2196,42 +2249,6 @@
      "rooms": [],
      "price": 14300,
      "area": 6.16
-    },
-    {
-     "type": "4.1帖",
-     "tatami": 4.1,
-     "w": 290,
-     "d": 230,
-     "h": 230,
-     "total": 1,
-     "vacant": 0,
-     "rooms": [],
-     "price": 14300,
-     "area": 6.67
-    },
-    {
-     "type": "6.0帖",
-     "tatami": 6.0,
-     "w": 230,
-     "d": 450,
-     "h": 230,
-     "total": 1,
-     "vacant": 0,
-     "rooms": [],
-     "price": 19800,
-     "area": 10.35
-    },
-    {
-     "type": "8.4帖",
-     "tatami": 8.4,
-     "w": 230,
-     "d": 590,
-     "h": 230,
-     "total": 4,
-     "vacant": 0,
-     "rooms": [],
-     "price": 24200,
-     "area": 13.57
     }
    ],
    "summary": "満室御礼"
@@ -2246,7 +2263,7 @@
    "show_area": false,
    "detail_px": 26,
    "total": 38,
-   "vacant": 1,
+   "vacant": 3,
    "rows": [
     {
      "type": "1.4帖",
@@ -2267,8 +2284,10 @@
      "d": 230,
      "h": 230,
      "total": 2,
-     "vacant": 0,
-     "rooms": [],
+     "vacant": 1,
+     "rooms": [
+      "nT33"
+     ],
      "price": 11000,
      "area": 3.22
     },
@@ -2365,13 +2384,15 @@
      "d": 590,
      "h": 230,
      "total": 14,
-     "vacant": 0,
-     "rooms": [],
+     "vacant": 1,
+     "rooms": [
+      "S10"
+     ],
      "price": 28600,
      "area": 13.57
     }
    ],
-   "summary": "3.2帖 空き室有り"
+   "summary": "2.0帖・3.2帖・8.4帖 空き室有り"
   },
   "hayasi_a": {
    "name": "林A",
@@ -2383,7 +2404,7 @@
    "show_area": true,
    "detail_px": null,
    "total": 8,
-   "vacant": 0,
+   "vacant": 1,
    "rows": [
     {
      "type": "2.2帖",
@@ -2392,8 +2413,10 @@
      "d": 170,
      "h": 200,
      "total": 2,
-     "vacant": 0,
-     "rooms": [],
+     "vacant": 1,
+     "rooms": [
+      "T7"
+     ],
      "price": 9900,
      "area": 3.57
     },
@@ -2434,7 +2457,7 @@
      "area": 13.57
     }
    ],
-   "summary": "満室御礼"
+   "summary": "2.2帖 空き室有り"
   },
   "hayasi_b": {
    "name": "林B",
@@ -2446,7 +2469,7 @@
    "show_area": false,
    "detail_px": 20,
    "total": 16,
-   "vacant": 2,
+   "vacant": 1,
    "rows": [
     {
      "type": "1.5帖",
@@ -2469,10 +2492,8 @@
      "d": 230,
      "h": 230,
      "total": 3,
-     "vacant": 1,
-     "rooms": [
-      "T19"
-     ],
+     "vacant": 0,
+     "rooms": [],
      "price": 11000,
      "area": 4.37
     },
@@ -2513,7 +2534,7 @@
      "area": 13.57
     }
    ],
-   "summary": "1.5帖・2.6帖 空き室有り"
+   "summary": "1.5帖 空き室有り"
   },
   "hayasi_c": {
    "name": "林C",
@@ -2525,7 +2546,7 @@
    "show_area": true,
    "detail_px": null,
    "total": 23,
-   "vacant": 1,
+   "vacant": 2,
    "rows": [
     {
      "type": "1.4帖",
@@ -2534,9 +2555,10 @@
      "d": 120,
      "h": 230,
      "total": 2,
-     "vacant": 1,
+     "vacant": 2,
      "rooms": [
-      "ST2806"
+      "ST2806",
+      "ST2807"
      ],
      "price": 6600,
      "area": 2.28
@@ -4253,7 +4275,7 @@
    "show_area": false,
    "detail_px": null,
    "total": 8,
-   "vacant": 0,
+   "vacant": 1,
    "rows": [
     {
      "room": "BKST01",
@@ -4313,7 +4335,7 @@
      "h": 179,
      "area": 3.18,
      "price": 13200,
-     "vacant": false
+     "vacant": true
     },
     {
      "room": "BKST06",
@@ -4352,7 +4374,7 @@
      "vacant": false
     }
    ],
-   "summary": "満室御礼"
+   "summary": "空室有（1台）"
   },
   "nakashinden_bike": {
    "name": "中新田",
@@ -4472,7 +4494,7 @@
      "h": 179,
      "area": 3.18,
      "price": 13750,
-     "vacant": false
+     "vacant": true
     },
     {
      "room": "BKST10",
@@ -4484,7 +4506,7 @@
      "h": 179,
      "area": 3.18,
      "price": 13750,
-     "vacant": true
+     "vacant": false
     }
    ],
    "summary": "空室有（2台）"
@@ -4601,7 +4623,7 @@
    "show_area": false,
    "detail_px": 20,
    "total": 10,
-   "vacant": 0,
+   "vacant": 1,
    "rows": [
     {
      "type": "2.0帖",
@@ -4646,8 +4668,10 @@
      "d": 580,
      "h": 230,
      "total": 3,
-     "vacant": 0,
-     "rooms": [],
+     "vacant": 1,
+     "rooms": [
+      "T3"
+     ],
      "price": 26400,
      "area": 12.76
     },
@@ -4676,7 +4700,7 @@
      "area": 13.57
     }
    ],
-   "summary": "満室御礼"
+   "summary": "8.0帖 空き室有り"
   },
   "simoogino_d_bike": {
    "name": "下荻野D",
@@ -4799,7 +4823,7 @@
    "show_area": false,
    "detail_px": null,
    "total": 16,
-   "vacant": 5,
+   "vacant": 4,
    "rows": [
     {
      "room": "PL1",
@@ -4847,7 +4871,7 @@
      "h": null,
      "area": 1.62,
      "price": 14300,
-     "vacant": true
+     "vacant": false
     },
     {
      "room": "PL5",
@@ -4871,7 +4895,7 @@
      "h": null,
      "area": 1.62,
      "price": 14300,
-     "vacant": true
+     "vacant": false
     },
     {
      "room": "PL7",
@@ -4895,7 +4919,7 @@
      "h": null,
      "area": 1.62,
      "price": 14300,
-     "vacant": false
+     "vacant": true
     },
     {
      "room": "PL9",
@@ -4994,7 +5018,7 @@
      "vacant": false
     }
    ],
-   "summary": "空室有（5台）"
+   "summary": "空室有（4台）"
   },
   "hadanohoncyou_tr": {
    "name": "TR秦野本町",
@@ -5006,7 +5030,7 @@
    "show_area": false,
    "detail_px": null,
    "total": 27,
-   "vacant": 17,
+   "vacant": 16,
    "rows": [
     {
      "room": "1",
@@ -5270,7 +5294,7 @@
      "h": 185,
      "area": 1.35,
      "price": 5400,
-     "vacant": true
+     "vacant": false
     },
     {
      "room": "23",
@@ -5333,7 +5357,7 @@
      "vacant": true
     }
    ],
-   "summary": "空室有（17室）"
+   "summary": "空室有（16室）"
   },
   "tumadanisi_bike": {
    "name": "妻田西",
@@ -5345,7 +5369,7 @@
    "show_area": false,
    "detail_px": null,
    "total": 23,
-   "vacant": 18,
+   "vacant": 17,
    "rows": [
     {
      "room": "1",
@@ -5501,7 +5525,7 @@
      "h": 165,
      "area": 3.24,
      "price": 9350,
-     "vacant": true
+     "vacant": false
     },
     {
      "room": "14",
@@ -5624,7 +5648,7 @@
      "vacant": true
     }
    ],
-   "summary": "空室有（18台）"
+   "summary": "空室有（17台）"
   },
   "tsurumakionsen_tr": {
    "name": "鶴巻温泉駅前",
@@ -5816,7 +5840,7 @@
      "h": 210,
      "area": 1.6,
      "price": 7700,
-     "vacant": true
+     "vacant": false
     },
     {
      "room": "16",
@@ -5840,7 +5864,7 @@
      "h": 210,
      "area": 1.4,
      "price": 6776,
-     "vacant": false
+     "vacant": true
     },
     {
      "room": "18",
@@ -5942,7 +5966,7 @@
    "show_area": true,
    "detail_px": null,
    "total": 14,
-   "vacant": 11,
+   "vacant": 7,
    "rows": [
     {
      "room": "1",
@@ -5978,7 +6002,7 @@
      "h": 215,
      "area": 5.3,
      "price": 14850,
-     "vacant": true
+     "vacant": false
     },
     {
      "room": "4",
@@ -5990,7 +6014,7 @@
      "h": 215,
      "area": 5.3,
      "price": 14850,
-     "vacant": true
+     "vacant": false
     },
     {
      "room": "5",
@@ -6002,7 +6026,7 @@
      "h": 215,
      "area": 5.3,
      "price": 14850,
-     "vacant": true
+     "vacant": false
     },
     {
      "room": "6",
@@ -6014,7 +6038,7 @@
      "h": 215,
      "area": 5.3,
      "price": 14850,
-     "vacant": true
+     "vacant": false
     },
     {
      "room": "7",
@@ -6113,7 +6137,7 @@
      "vacant": true
     }
    ],
-   "summary": "空室有（11室）"
+   "summary": "空室有（7室）"
   },
   "nakatu_c": {
    "name": "中津C",
@@ -6125,7 +6149,7 @@
    "show_area": false,
    "detail_px": null,
    "total": 6,
-   "vacant": 4,
+   "vacant": 1,
    "rows": [
     {
      "type": "2.6帖",
@@ -6134,10 +6158,8 @@
      "d": 220,
      "h": 230,
      "total": 3,
-     "vacant": 3,
+     "vacant": 1,
      "rooms": [
-      "ST4",
-      "ST5",
       "ST6"
      ],
      "price": 15400,
@@ -6150,10 +6172,8 @@
      "d": 220,
      "h": 230,
      "total": 2,
-     "vacant": 1,
-     "rooms": [
-      "T3"
-     ],
+     "vacant": 0,
+     "rooms": [],
      "price": 24200,
      "area": 6.38
     },
@@ -6182,7 +6202,7 @@
      "area": 3.48
     }
    ],
-   "summary": "2.6帖・4.0帖 空き室有り"
+   "summary": "2.6帖 空き室有り"
   },
   "nakatu_c_bike": {
    "name": "中津C",
@@ -6212,7 +6232,5 @@
    "summary": "満室御礼"
   }
  },
- "warnings": [
-  "検算差異 旭町: operatingstatus 空室=1 / 生成=0"
- ]
+ "warnings": []
 }
