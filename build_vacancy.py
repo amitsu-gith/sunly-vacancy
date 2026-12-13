@@ -150,6 +150,7 @@ def build_store(m, src):
         'campaign': (m.get('campaign') or '').strip(),   # 空室があるときだけ表示する文言
         'show_area': m.get('show_area') == '1',              # 表に面積の列を出す（いまのHPに広さ㎡がある店舗）
         'detail_px': num(m.get('detail_px') or ''),          # 店舗ページの一言の文字サイズ（元のページに合わせる）
+        'summary_max': num(m.get('summary_max') or ''),      # 一言は空室がこの数以下のときだけ出す。空欄は常に出す（2026-12-13 指示）
         'total': len(src), 'vacant': 0, 'rows': [],
     }
     irregular = set((m.get('irregular_rooms') or '').split())   # 店舗マスタで変形とする室（ファボックに記入が無いもの）

@@ -7,6 +7,7 @@
  * data-note     … 空室があるときだけ出す文言（省略時は店舗マスタの campaign 列）。空文字で非表示
  * data-repeat   … table で N 行ごとに項目名の行を挟む（既定: 室番号別=10、タイプ別=0）
  * data-size     … summary の文字サイズ（px）。既定は一覧ページと同じ 20。店舗ページは元のページの大きさ（店舗マスタの detail_px）を入れる
+ * data-max      … summary は空室がこの数以下のときだけ出す（超えると何も出さない）。省略時は店舗マスタの summary_max。どちらも無ければ常に出す
  * 幅・奥・高はすべて cm で出す。
  * 室番号別の表（mode=room の店舗）だけ:
  *   data-filter … 室番号の頭文字で絞る（例 "PT"、"PL,PT"）
@@ -62,7 +63,15 @@
     return px > 0 ? ' style="font-size:' + px + 'px"' : '';
   }
 
+  /* 一言は空室が上限以下のときだけ出す。data-max があれば優先、無ければ店舗マスタの summary_max。どちらも無ければ常に出す */
+  function overMax(el, e) {
+    var a = el.getAttribute('data-max');
+    var max = (a != null && a !== '') ? parseInt(a, 10) : e.summary_max;
+    return max != null && !isNaN(max) && e.vacant > max;
+  }
+
   function renderSummary(el, e, data) {
+    if (overMax(el, e)) { el.innerHTML = ''; return; }
     el.innerHTML = '<div class="sv-summary"' + sizeAttr(el) + '>' + esc(e.summary) + campaignLine(el, e) + '</div>';
   }
 
