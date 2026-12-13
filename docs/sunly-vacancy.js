@@ -46,6 +46,23 @@
       return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c];
     });
   }
+  /* ページ内の目印（id）を探して "#id" を返す。無ければ空。
+   * 全角・半角の違いは無視する（TR平塚明石町は「０１部屋」「０2部屋」と全角が混じる。2026-12-13） */
+  var anchorMap = null;
+  function nfkc(s) { return s.normalize ? s.normalize('NFKC') : s; }
+  function pageAnchor(id) {
+    if (document.getElementById(id)) return '#' + id;
+    if (!anchorMap) {
+      anchorMap = {};
+      var els = document.querySelectorAll('[id]');
+      for (var i = 0; i < els.length; i++) {
+        var k = nfkc(els[i].id);
+        if (!(k in anchorMap)) anchorMap[k] = els[i].id;
+      }
+    }
+    var hit = anchorMap[nfkc(id)];
+    return hit ? '#' + hit : '';
+  }
   function yen(n) { return n == null ? '' : '￥' + Number(n).toLocaleString('ja-JP'); }
   function toCm(v) { return v == null ? '' : String(v); }
 
@@ -114,7 +131,8 @@
           var t = esc(r.room) + (r.irregular ? '<br>変形' : '');
           if (link) {
             var href = link.replace('{room}', r.room);
-            if (href.charAt(0) !== '#' || document.getElementById(href.slice(1))) t = '<a href="' + esc(href) + '">' + t + '</a>';
+            if (href.charAt(0) === '#') href = pageAnchor(href.slice(1));
+            if (href) t = '<a href="' + esc(href) + '">' + t + '</a>';
           }
           return '<td>' + t + '</td>';
         }],
