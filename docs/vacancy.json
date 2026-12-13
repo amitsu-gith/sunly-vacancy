@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-07 16:05",
- "source_time": "2026-12-07 16:05",
+ "generated_at": "2026-12-13 09:05",
+ "source_time": "2026-12-13 09:02",
  "stores": {
   "sagamidai_tr": {
    "name": "TR相模台",
@@ -743,7 +743,7 @@
    "show_area": false,
    "detail_px": null,
    "total": 60,
-   "vacant": 3,
+   "vacant": 2,
    "rows": [
     {
      "type": "1.5帖",
@@ -752,11 +752,10 @@
      "d": 220,
      "h": 230,
      "total": 20,
-     "vacant": 3,
+     "vacant": 2,
      "rooms": [
       "DT44",
-      "DT63",
-      "DT65"
+      "DT63"
      ],
      "price": 6600,
      "area": 2.42
@@ -899,7 +898,7 @@
    "show_area": false,
    "detail_px": null,
    "total": 18,
-   "vacant": 0,
+   "vacant": 18,
    "rows": [
     {
      "type": "2.6帖",
@@ -908,8 +907,15 @@
      "d": 220,
      "h": 230,
      "total": 6,
-     "vacant": 0,
-     "rooms": [],
+     "vacant": 6,
+     "rooms": [
+      "ST7",
+      "ST8",
+      "ST9",
+      "T10",
+      "T11",
+      "T12"
+     ],
      "price": 12100,
      "area": 4.2
     },
@@ -920,8 +926,11 @@
      "d": 260,
      "h": 200,
      "total": 2,
-     "vacant": 0,
-     "rooms": [],
+     "vacant": 2,
+     "rooms": [
+      "T17",
+      "T18"
+     ],
      "price": 14850,
      "area": 5.2
     },
@@ -932,8 +941,13 @@
      "d": 230,
      "h": 230,
      "total": 4,
-     "vacant": 0,
-     "rooms": [],
+     "vacant": 4,
+     "rooms": [
+      "T15",
+      "T16",
+      "sT13",
+      "sT14"
+     ],
      "price": 18480,
      "area": 6.6
     },
@@ -944,13 +958,20 @@
      "d": 590,
      "h": 230,
      "total": 6,
-     "vacant": 0,
-     "rooms": [],
+     "vacant": 6,
+     "rooms": [
+      "T1",
+      "T2",
+      "T3",
+      "T4",
+      "T5",
+      "T6"
+     ],
      "price": 27500,
      "area": 13.5
     }
    ],
-   "summary": "満室御礼"
+   "summary": "2.6帖・3.2帖・4.1帖・8.0帖 空き室有り"
   },
   "kokubuminami": {
    "name": "国分南",
@@ -1017,7 +1038,7 @@
    "show_area": false,
    "detail_px": 20,
    "total": 17,
-   "vacant": 1,
+   "vacant": 0,
    "rows": [
     {
      "type": "2.2帖",
@@ -1026,10 +1047,8 @@
      "d": 185,
      "h": 215,
      "total": 6,
-     "vacant": 1,
-     "rooms": [
-      "S3103"
-     ],
+     "vacant": 0,
+     "rooms": [],
      "price": 13750,
      "area": 3.52
     },
@@ -1046,7 +1065,7 @@
      "area": 5.27
     }
    ],
-   "summary": "2.2帖 空き室有り"
+   "summary": "満室御礼"
   },
   "sagamidai_bike": {
    "name": "相模台",
@@ -1313,7 +1332,7 @@
    "show_area": false,
    "detail_px": 20,
    "total": 17,
-   "vacant": 1,
+   "vacant": 0,
    "rows": [
     {
      "type": "1.0帖",
@@ -1334,10 +1353,8 @@
      "d": 230,
      "h": 230,
      "total": 5,
-     "vacant": 1,
-     "rooms": [
-      "sT3709"
-     ],
+     "vacant": 0,
+     "rooms": [],
      "price": 6600,
      "area": 2.53
     },
@@ -1414,7 +1431,7 @@
      "area": 13.57
     }
    ],
-   "summary": "1.5帖 空き室有り"
+   "summary": "満室御礼"
   },
   "tumadanisi_a": {
    "name": "妻田西A",
@@ -1426,7 +1443,7 @@
    "show_area": false,
    "detail_px": 26,
    "total": 22,
-   "vacant": 1,
+   "vacant": 0,
    "rows": [
     {
      "type": "2.0帖",
@@ -1471,10 +1488,8 @@
      "d": 260,
      "h": 200,
      "total": 2,
-     "vacant": 1,
-     "rooms": [
-      "T14"
-     ],
+     "vacant": 0,
+     "rooms": [],
      "price": 12100,
      "area": 5.2
     },
@@ -1503,7 +1518,7 @@
      "area": 13.57
     }
    ],
-   "summary": "3.2帖 空き室有り"
+   "summary": "満室御礼"
   },
   "tumadanisi_b": {
    "name": "妻田西B",
@@ -4347,7 +4362,7 @@
    "show_area": false,
    "detail_px": null,
    "total": 10,
-   "vacant": 2,
+   "vacant": 1,
    "rows": [
     {
      "room": "BKST01",
@@ -4431,7 +4446,7 @@
      "h": 179,
      "area": 3.18,
      "price": 13750,
-     "vacant": true
+     "vacant": false
     },
     {
      "room": "BKST08",
@@ -4470,7 +4485,7 @@
      "vacant": false
     }
    ],
-   "summary": "空室有（2台）"
+   "summary": "空室有（1台）"
   },
   "simoimaizumi": {
    "name": "下今泉",
