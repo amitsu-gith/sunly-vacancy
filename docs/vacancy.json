@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-14 08:06",
- "source_time": "2026-12-13 09:52",
+ "generated_at": "2026-12-16 08:18",
+ "source_time": "2026-12-16 08:17",
  "stores": {
   "sagamidai_tr": {
    "name": "TR相模台",
@@ -1691,8 +1691,8 @@
    "show_area": false,
    "detail_px": null,
    "summary_max": null,
-   "total": 19,
-   "vacant": 2,
+   "total": 22,
+   "vacant": 5,
    "rows": [
     {
      "type": "5.0帖",
@@ -1712,10 +1712,13 @@
      "w": 230,
      "d": 590,
      "h": 230,
-     "total": 18,
-     "vacant": 2,
+     "total": 21,
+     "vacant": 5,
      "rooms": [
       "T8",
+      "T9",
+      "T10",
+      "T11",
       "T23"
      ],
      "price": 24200,
@@ -4407,7 +4410,7 @@
    "detail_px": null,
    "summary_max": null,
    "total": 10,
-   "vacant": 1,
+   "vacant": 0,
    "rows": [
     {
      "room": "BKST01",
@@ -4515,7 +4518,7 @@
      "h": 179,
      "area": 3.18,
      "price": 13750,
-     "vacant": true
+     "vacant": false
     },
     {
      "room": "BKST10",
@@ -4530,7 +4533,7 @@
      "vacant": false
     }
    ],
-   "summary": "空室有（1台）"
+   "summary": "満室御礼"
   },
   "simoimaizumi": {
    "name": "下今泉",
@@ -4849,7 +4852,7 @@
    "detail_px": null,
    "summary_max": null,
    "total": 16,
-   "vacant": 4,
+   "vacant": 3,
    "rows": [
     {
      "room": "PL1",
@@ -4993,7 +4996,7 @@
      "h": 165,
      "area": 3.24,
      "price": 16500,
-     "vacant": true
+     "vacant": false
     },
     {
      "room": "PT4",
@@ -5044,7 +5047,7 @@
      "vacant": false
     }
    ],
-   "summary": "空室有（4台）"
+   "summary": "空室有（3台）"
   },
   "hadanohoncyou_tr": {
    "name": "TR秦野本町",
@@ -5057,7 +5060,7 @@
    "detail_px": null,
    "summary_max": 3,
    "total": 27,
-   "vacant": 16,
+   "vacant": 15,
    "rows": [
     {
      "room": "1",
@@ -5211,7 +5214,7 @@
      "w": 90,
      "d": 90,
      "h": 190,
-     "area": 1.08,
+     "area": 0.81,
      "price": 4200,
      "vacant": true
     },
@@ -5223,7 +5226,7 @@
      "w": 140,
      "d": 150,
      "h": 190,
-     "area": 1.08,
+     "area": 2.1,
      "price": 9700,
      "vacant": true
     },
@@ -5381,10 +5384,10 @@
      "h": 190,
      "area": 2.31,
      "price": 10600,
-     "vacant": true
+     "vacant": false
     }
    ],
-   "summary": "空室有（16室）"
+   "summary": "空室有（15室）"
   },
   "tumadanisi_bike": {
    "name": "妻田西",
@@ -5397,7 +5400,7 @@
    "detail_px": null,
    "summary_max": null,
    "total": 23,
-   "vacant": 17,
+   "vacant": 16,
    "rows": [
     {
      "room": "1",
@@ -5613,7 +5616,7 @@
      "h": null,
      "area": 3.77,
      "price": 7700,
-     "vacant": true
+     "vacant": false
     },
     {
      "room": "19",
@@ -5676,7 +5679,7 @@
      "vacant": true
     }
    ],
-   "summary": "空室有（17台）"
+   "summary": "空室有（16台）"
   },
   "tsurumakionsen_tr": {
    "name": "鶴巻温泉駅前",
@@ -5689,7 +5692,7 @@
    "detail_px": null,
    "summary_max": 3,
    "total": 20,
-   "vacant": 15,
+   "vacant": 14,
    "rows": [
     {
      "room": "1",
@@ -5857,7 +5860,7 @@
      "h": 210,
      "area": 1.6,
      "price": 7700,
-     "vacant": true
+     "vacant": false
     },
     {
      "room": "15",
@@ -5932,7 +5935,7 @@
      "vacant": true
     }
    ],
-   "summary": "空室有（15室）"
+   "summary": "空室有（14室）"
   },
   "asahicyo_bike": {
    "name": "旭町",
