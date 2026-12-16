@@ -32,3 +32,16 @@ if ($LASTEXITCODE -ne 0) {
 } else {
     Write-Host '変更なし'
 }
+
+# ポータルサイト（e-トランク・JAPANトランク・バイク庫・収納名人）の比べ直し（2026-12-16 追加）
+#   同じファボックの CSV で、直す必要がある部屋の一覧（ポータル要修正一覧.xlsx）を作り直す。数分かかる
+#   共有ドライブにスクリプトがあるときだけ動く。失敗しても HP の更新（上）には影響しない
+$Compare = 'G:\共有ドライブ\VAIO\Claude Code\projects\サンリー\ポータルサイト更新\output\scripts\run_compare.ps1'
+if (Test-Path $Compare) {
+    try {
+        & powershell -NoProfile -ExecutionPolicy Bypass -File $Compare
+        if ($LASTEXITCODE -ne 0) { Write-Host '比べ直しが失敗しました（HP の更新は済んでいます）' -ForegroundColor Yellow }
+    } catch {
+        Write-Host "比べ直しが失敗しました（HP の更新は済んでいます）：$_" -ForegroundColor Yellow
+    }
+}
