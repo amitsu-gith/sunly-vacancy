@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-16 08:18",
- "source_time": "2026-12-16 08:17",
+ "generated_at": "2026-12-17 09:08",
+ "source_time": "2026-12-17 09:08",
  "stores": {
   "sagamidai_tr": {
    "name": "TR相模台",
@@ -269,7 +269,7 @@
    "detail_px": 24,
    "summary_max": null,
    "total": 19,
-   "vacant": 0,
+   "vacant": 1,
    "rows": [
     {
      "type": "1.5帖",
@@ -290,8 +290,10 @@
      "d": 220,
      "h": 230,
      "total": 3,
-     "vacant": 0,
-     "rooms": [],
+     "vacant": 1,
+     "rooms": [
+      "nT4"
+     ],
      "price": 14300,
      "area": 4.18
     },
@@ -332,7 +334,7 @@
      "area": 13.57
     }
    ],
-   "summary": "満室御礼"
+   "summary": "2.6帖 空き室有り"
   },
   "isobe": {
    "name": "磯部",
@@ -854,7 +856,7 @@
    "detail_px": 26,
    "summary_max": null,
    "total": 8,
-   "vacant": 1,
+   "vacant": 0,
    "rows": [
     {
      "type": "2.0帖",
@@ -887,15 +889,13 @@
      "d": 220,
      "h": 230,
      "total": 1,
-     "vacant": 1,
-     "rooms": [
-      "sT3608"
-     ],
+     "vacant": 0,
+     "rooms": [],
      "price": 22000,
      "area": 9.46
     }
    ],
-   "summary": "6.0帖 空き室有り"
+   "summary": "満室御礼"
   },
   "kamiogino_a": {
    "name": "上荻野A",
@@ -1050,7 +1050,7 @@
    "detail_px": 20,
    "summary_max": null,
    "total": 17,
-   "vacant": 0,
+   "vacant": 1,
    "rows": [
     {
      "type": "2.2帖",
@@ -1059,8 +1059,10 @@
      "d": 185,
      "h": 215,
      "total": 6,
-     "vacant": 0,
-     "rooms": [],
+     "vacant": 1,
+     "rooms": [
+      "S3103"
+     ],
      "price": 13750,
      "area": 3.52
     },
@@ -1077,7 +1079,7 @@
      "area": 5.27
     }
    ],
-   "summary": "満室御礼"
+   "summary": "2.2帖 空き室有り"
   },
   "sagamidai_bike": {
    "name": "相模台",
@@ -1348,7 +1350,7 @@
    "detail_px": 20,
    "summary_max": null,
    "total": 17,
-   "vacant": 0,
+   "vacant": 1,
    "rows": [
     {
      "type": "1.0帖",
@@ -1369,8 +1371,10 @@
      "d": 230,
      "h": 230,
      "total": 5,
-     "vacant": 0,
-     "rooms": [],
+     "vacant": 1,
+     "rooms": [
+      "sT3710"
+     ],
      "price": 6600,
      "area": 2.53
     },
@@ -1447,7 +1451,7 @@
      "area": 13.57
     }
    ],
-   "summary": "満室御礼"
+   "summary": "1.5帖 空き室有り"
   },
   "tumadanisi_a": {
    "name": "妻田西A",
