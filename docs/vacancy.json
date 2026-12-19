@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-18 13:49",
- "source_time": "2026-12-18 13:48",
+ "generated_at": "2026-12-19 09:09",
+ "source_time": "2026-12-19 09:02",
  "stores": {
   "sagamidai_tr": {
    "name": "TR相模台",
@@ -2711,7 +2711,7 @@
    "detail_px": 24,
    "summary_max": null,
    "total": 19,
-   "vacant": 3,
+   "vacant": 2,
    "rows": [
     {
      "type": "1.4帖",
@@ -2770,10 +2770,9 @@
      "d": 590,
      "h": 230,
      "total": 13,
-     "vacant": 2,
+     "vacant": 1,
      "rooms": [
-      "T3405",
-      "T3412"
+      "T3405"
      ],
      "price": 26400,
      "area": 13.57
@@ -6272,5 +6271,7 @@
    "summary": "満室御礼"
   }
  },
- "warnings": []
+ "warnings": [
+  "検算差異 林D: operatingstatus 空室=3 / 生成=2"
+ ]
 }
