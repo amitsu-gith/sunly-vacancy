@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19 09:09",
+ "generated_at": "2026-12-20 09:00",
  "source_time": "2026-12-19 09:02",
  "stores": {
   "sagamidai_tr": {
@@ -3923,7 +3923,7 @@
      "room": "BKST1",
      "irregular": false,
      "type": "バイク単W137",
-     "tatami": 3.2,
+     "tatami": null,
      "w": 126,
      "d": 252,
      "h": 179,
@@ -3935,7 +3935,7 @@
      "room": "BKST2",
      "irregular": false,
      "type": "バイク単W137",
-     "tatami": 3.2,
+     "tatami": null,
      "w": 126,
      "d": 252,
      "h": 179,
@@ -3947,7 +3947,7 @@
      "room": "BKST3",
      "irregular": false,
      "type": "バイク単W137",
-     "tatami": 3.2,
+     "tatami": null,
      "w": 126,
      "d": 252,
      "h": 179,

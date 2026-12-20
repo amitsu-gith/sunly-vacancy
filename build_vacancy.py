@@ -154,16 +154,19 @@ def build_store(m, src):
         'total': len(src), 'vacant': 0, 'rows': [],
     }
     irregular = set((m.get('irregular_rooms') or '').split())   # 店舗マスタで変形とする室（ファボックに記入が無いもの）
+    # tatami_ignore … ファボックの帖がこの値の部屋は帖を空欄にする（入力誤りを直せない部屋用。値が変われば自動で出る。2026-12-20 指示）
+    tatami_ignore = {num(x) for x in (m.get('tatami_ignore') or '').split()}
     if m['mode'] == 'room':
         items = []
         for r in src:
             no = room_no(r['トランクルームNo'], r['店舗'])
             v = is_vacant(r)
+            tatami = num(r['面積（畳）']) or tatami_of(r['トランクルーム種別'])
             items.append({
                 'room': no,
                 'irregular': is_irregular(r) or no in irregular,
                 'type': type_label(r['トランクルーム種別']),
-                'tatami': num(r['面積（畳）']) or tatami_of(r['トランクルーム種別']),
+                'tatami': None if tatami in tatami_ignore else tatami,
                 'w': num(r['幅cm']), 'd': num(r['奥行cm']), 'h': num(r['高さcm']),
                 'area': num(r['面積（平米）']) or sqm_of(r['トランクルーム種別']) or area_of(num(r['幅cm']), num(r['奥行cm'])),
                 'price': num(r['金額（税込）']),
