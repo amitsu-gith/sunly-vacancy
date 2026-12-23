@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-20 11:03",
- "source_time": "2026-12-20 08:37",
+ "generated_at": "2026-12-23 18:46",
+ "source_time": "2026-12-23 18:45",
  "stores": {
   "sagamidai_tr": {
    "name": "TR相模台",
@@ -411,7 +411,7 @@
    "detail_px": 20,
    "summary_max": null,
    "total": 32,
-   "vacant": 0,
+   "vacant": 1,
    "rows": [
     {
      "type": "3.2帖",
@@ -420,8 +420,10 @@
      "d": 260,
      "h": 200,
      "total": 8,
-     "vacant": 0,
-     "rooms": [],
+     "vacant": 1,
+     "rooms": [
+      "T19"
+     ],
      "price": 16500,
      "area": 5.2
     },
@@ -462,7 +464,7 @@
      "area": 13.57
     }
    ],
-   "summary": "満室御礼"
+   "summary": "3.2帖 空き室有り"
   },
   "oikawa": {
    "name": "及川",
@@ -908,7 +910,7 @@
    "detail_px": null,
    "summary_max": null,
    "total": 18,
-   "vacant": 18,
+   "vacant": 17,
    "rows": [
     {
      "type": "2.6帖",
@@ -951,10 +953,9 @@
      "d": 230,
      "h": 230,
      "total": 4,
-     "vacant": 4,
+     "vacant": 3,
      "rooms": [
       "T15",
-      "T16",
       "sT13",
       "sT14"
      ],
@@ -5396,6 +5397,7 @@
   }
  },
  "warnings": [
+  "検算差異 上荻野A: operatingstatus 空室=18 / 生成=17",
   "検算差異 林D: operatingstatus 空室=3 / 生成=2"
  ]
 }
