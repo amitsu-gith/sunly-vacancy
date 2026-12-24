@@ -287,7 +287,7 @@ def build(csv_dir, out_dir, master_path):
                 mine[m['faboc_store']] += stores[m['key']]['vacant']
         for s, v in mine.items():
             if s in agg and agg[s] != v:
-                warnings.append(f'検算差異 {s}: operatingstatus 空室={agg[s]} / 生成={v}')
+                warnings.append(f'空室数の食い違い {s}：ファボックの稼働状況表は {agg[s]}室、HP は {v}室')
 
     data = {
         'generated_at': now.strftime('%Y-%m-%d %H:%M'),
@@ -340,4 +340,7 @@ if __name__ == '__main__':
     print(f'生成完了: {len(d["stores"])}店舗  空室合計 {sum(e["vacant"] for e in d["stores"].values())}  '
           f'CSV日時 {d["source_time"]}')
     for w in d['warnings']:
-        print('WARN:', w)
+        print('注意：', w)
+    if any(w.startswith('空室数の食い違い') for w in d['warnings']):
+        # 稼働状況表（operatingstatus.csv）は契約の開始前の部屋を空室に数えるが、HP は「貸出待ち」の部屋だけを空室にする（2026-12-24 確認）
+        print('  （予約が入って入居前の部屋は、稼働状況表では空室・HP では満室になるため。HP の表示はこれで正しい）')
