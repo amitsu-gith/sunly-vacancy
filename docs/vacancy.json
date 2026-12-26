@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-25 10:21",
- "source_time": "2026-12-25 09:33",
+ "generated_at": "2026-12-26 12:06",
+ "source_time": "2026-12-26 12:04",
  "stores": {
   "sagamidai_tr": {
    "name": "TR相模台",
@@ -1133,7 +1133,7 @@
    "detail_px": 26,
    "summary_max": null,
    "total": 38,
-   "vacant": 1,
+   "vacant": 0,
    "rows": [
     {
      "type": "1.1帖",
@@ -1166,10 +1166,8 @@
      "d": 170,
      "h": 210,
      "total": 8,
-     "vacant": 1,
-     "rooms": [
-      "nT1614"
-     ],
+     "vacant": 0,
+     "rooms": [],
      "price": 9900,
      "area": 3.57
     },
@@ -1234,7 +1232,7 @@
      "area": 13.57
     }
    ],
-   "summary": "2.2帖 空き室有り"
+   "summary": "満室御礼"
   },
   "cyuourinkannisi": {
    "name": "中央林間西",
@@ -5398,6 +5396,7 @@
  },
  "warnings": [
   "空室数の食い違い 上荻野A：ファボックの稼働状況表は 18室、HP は 17室",
+  "空室数の食い違い 中津Ｂ：ファボックの稼働状況表は 1室、HP は 0室",
   "空室数の食い違い 林D：ファボックの稼働状況表は 3室、HP は 2室"
  ]
 }
